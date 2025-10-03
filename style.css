@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #0078d7;
+  margin-bottom: 20px;
+}
+
+.checklist {
+  display: grid;
+  grid-template-columns: 1fr; 
+  gap: 12px;
+}
+
+.checklist label {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checklist input {
+  transform: scale(1.2);
+}
+
+@media (min-width: 600px) {
+  .checklist {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+#Seu-Progresso {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
